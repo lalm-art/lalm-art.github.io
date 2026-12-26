@@ -226,3 +226,11 @@ img, .org-card, .profile-logo, .ta-card-image {
   .ta-plates { grid-template-columns: 1fr; }
   .ta-partners li { grid-template-columns: 1fr; gap: .35rem; }
 }
+
+.org-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 1.25rem; }
+.org-meta { margin-top: 0; }
+.archive-video { margin: 2rem 0; max-width: 100%; }
+.archive-video video { width: 100%; max-height: 70vh; border-radius: var(--image-radius) var(--image-radius) 0 0; background: #000; display: block; }
+.archive-video figcaption { margin-top: .5rem; font-size: .875rem; color: var(--muted); }
+.ta-photo a { display: block; }
+.ta-photo img { width: 100%; height: auto; display: block; }

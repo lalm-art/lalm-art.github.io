@@ -69,6 +69,32 @@
   const taFiles = ['ta-pages', 'ta-photos', 'ta-illustrations', 'ta-introduction', 'ta-learning', 'ta-events', 'ta-exhibitions', 'ta-chengdu'];
   const loadedTaFiles = new Set();
   let taState = 'idle';
+  const modularOrgs = new Set(['feichuan', 'cementpark', 'cementpark-tokyo', 'feminale', 'cu', 'open-space']);
+  const orgStates = {};
+  function loadOrgArchive(orgId) {
+    if (window.lalmArchives?.[orgId] || orgStates[orgId] === 'loading') return;
+    orgStates[orgId] = 'loading';
+    const script = document.createElement('script');
+    script.src = 'content/org-' + orgId + '.js?v=20261227-orgs';
+    const done = () => {
+      orgStates[orgId] = window.lalmArchives?.[orgId] ? 'ready' : 'failed';
+      script.remove();
+      const [section, id] = currentPath();
+      if (section === 'participants' && id === orgId) render();
+    };
+    script.onload = done;
+    script.onerror = done;
+    document.head.append(script);
+  }
+  function orgRoute(entry, section) {
+    const archive = window.lalmArchives?.[entry.id];
+    if (archive && typeof orgArchive !== 'undefined') {
+      return orgArchive.render(entry, archive, section, {html, tx, local, crumb, orgUrl, extLink});
+    }
+    if (!orgStates[entry.id] || orgStates[entry.id] === 'idle') loadOrgArchive(entry.id);
+    const failed = orgStates[entry.id] === 'failed';
+    return {title:name(entry), markup:`<section class="subpage frame">${crumb([[tx('index'),'#/participants'],[name(entry)]])}<h1 class="page-title">${html(name(entry))}</h1><p role="status" class="body-copy">${html(tx(failed ? 'gravityLoadFailed' : 'gravityLoading'))}</p>${failed ? `<button class="text-link" data-org-retry="${html(entry.id)}">${html(tx('gravityRetry'))}</button>` : ''}</section>`};
+  }
   function loadTaArchive() {
     taState = 'loading';
     const pending = taFiles.filter(file => !loadedTaFiles.has(file)).map(file => new Promise(resolve => {
@@ -280,6 +306,9 @@
       if (id === 'ta-academy' && (!record || ['learning','events','exhibitions','chengdu'].includes(record))) {
         ({markup, title} = taRoute(entry, record));
       }
+      else if (entry && modularOrgs.has(id)) {
+        ({markup, title} = orgRoute(entry, record));
+      }
       else if (entry && !record) { markup = profile(entry); title = name(entry); }
       else if (entry) { const item = entry.items.find(value => value.id === record); if (item) { markup = detail(entry,item); title = local(item.title); } }
     }
@@ -337,6 +366,8 @@
   main.addEventListener('click',e=>{
     if (e.target.closest('[data-ta-retry]')) { loadTaArchive(); render(); return; }
     if (e.target.closest('[data-gravity-retry]')) { loadGravityData(); render(); return; }
+    const orgRetry = e.target.closest('[data-org-retry]');
+    if (orgRetry) { const oid = orgRetry.dataset.orgRetry; orgStates[oid] = 'idle'; loadOrgArchive(oid); render(); return; }
     const button=e.target.closest('[data-letter]');
     if (!button) return;
     filter=button.dataset.letter;
