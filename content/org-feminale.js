@@ -1,4 +1,4 @@
-// Auto-generated modular archive for feminale
+// Modular archive for feminale
 window.lalmArchives = window.lalmArchives || {};
 window.lalmArchives["feminale"] = {
   "id": "feminale",
@@ -25,7 +25,7 @@ window.lalmArchives["feminale"] = {
       "meta": [
         {
           "label": {
-            "zh": "发起人 / 参会者",
+            "zh": "发起人 / 负责人",
             "en": "Organizer"
           },
           "value": {
@@ -57,41 +57,17 @@ window.lalmArchives["feminale"] = {
       "video": {
         "src": "assets/feminale/lalm-video.mp4",
         "caption": {
-          "zh": "缘定剪辑的 LALM 现场回顾视频（2:34）",
-          "en": "LALM video edited by Yeonjeong (2:34)"
+          "zh": "Feminale 페미날레 现场影像（缘定剪辑）",
+          "en": "Feminale 페미날레 video (edited by Yeonjeong)"
         }
       },
-      "featuredPhotos": [
-        {
-          "src": "assets/feminale/feminale-01.webp",
-          "width": 646,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 01",
-            "en": "Feminale 페미날레 Archive 01"
-          }
-        },
-        {
-          "src": "assets/feminale/feminale-02.webp",
-          "width": 646,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 02",
-            "en": "Feminale 페미날레 Archive 02"
-          }
-        }
-      ],
       "cards": [
         {
           "section": "gallery",
           "cover": {
             "src": "assets/feminale/feminale-03.webp",
             "width": 1374,
-            "height": 1124,
-            "caption": {
-              "zh": "Feminale 페미날레 现场与项目档案 03",
-              "en": "Feminale 페미날레 Archive 03"
-            }
+            "height": 1124
           }
         }
       ]
@@ -99,250 +75,146 @@ window.lalmArchives["feminale"] = {
     {
       "id": "gallery",
       "label": {
-        "zh": "项目与现场图集 (26)",
-        "en": "Archive Gallery (26)",
-        "ja": "写真アーカイブ (26)",
-        "ko": "아카이브 갤러리 (26)",
-        "fr": "Galerie d’archives (26)"
+        "zh": "项目与现场图集",
+        "en": "Archive Gallery",
+        "ja": "写真アーカイブ",
+        "ko": "아카이브 갤러리",
+        "fr": "Galerie d’archives"
       },
       "lead": {
-        "zh": "缘定（Yeonjeong）提供的 Feminale 페미날레 历年现场、出版与项目影像（共 26 张）。",
-        "en": "26 photographs from Feminale 페미날레 performances, gatherings, and publications provided by Yeonjeong."
+        "zh": "Feminale 페미날레 历年现场、出版与项目影像。",
+        "en": "Photographs from Feminale 페미날레 performances, gatherings, and publications."
       },
       "gallery": [
         {
           "src": "assets/feminale/feminale-01.webp",
           "width": 646,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 01",
-            "en": "Feminale 페미날레 Archive 01"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-02.webp",
           "width": 646,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 02",
-            "en": "Feminale 페미날레 Archive 02"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-03.webp",
           "width": 1374,
-          "height": 1124,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 03",
-            "en": "Feminale 페미날레 Archive 03"
-          }
+          "height": 1124
         },
         {
           "src": "assets/feminale/feminale-04.webp",
           "width": 1050,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 04",
-            "en": "Feminale 페미날레 Archive 04"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-05.webp",
           "width": 1246,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 05",
-            "en": "Feminale 페미날레 Archive 05"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-06.webp",
           "width": 863,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 06",
-            "en": "Feminale 페미날레 Archive 06"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-07.webp",
           "width": 828,
-          "height": 743,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 07",
-            "en": "Feminale 페미날레 Archive 07"
-          }
+          "height": 743
         },
         {
           "src": "assets/feminale/feminale-08.webp",
           "width": 1119,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 08",
-            "en": "Feminale 페미날레 Archive 08"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-09.webp",
           "width": 1400,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 09",
-            "en": "Feminale 페미날레 Archive 09"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-10.webp",
           "width": 1400,
-          "height": 992,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 10",
-            "en": "Feminale 페미날레 Archive 10"
-          }
+          "height": 992
         },
         {
           "src": "assets/feminale/feminale-11.webp",
           "width": 1007,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 11",
-            "en": "Feminale 페미날레 Archive 11"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-12.webp",
           "width": 828,
-          "height": 1054,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 12",
-            "en": "Feminale 페미날레 Archive 12"
-          }
+          "height": 1054
         },
         {
           "src": "assets/feminale/feminale-13.webp",
           "width": 821,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 13",
-            "en": "Feminale 페미날레 Archive 13"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-14.webp",
           "width": 1400,
-          "height": 1345,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 14",
-            "en": "Feminale 페미날레 Archive 14"
-          }
+          "height": 1345
         },
         {
           "src": "assets/feminale/feminale-15.webp",
           "width": 1400,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 15",
-            "en": "Feminale 페미날레 Archive 15"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-16.webp",
           "width": 993,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 16",
-            "en": "Feminale 페미날레 Archive 16"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-17.webp",
           "width": 991,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 17",
-            "en": "Feminale 페미날레 Archive 17"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-18.webp",
           "width": 993,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 18",
-            "en": "Feminale 페미날레 Archive 18"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-19.webp",
           "width": 994,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 19",
-            "en": "Feminale 페미날레 Archive 19"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-20.webp",
           "width": 1050,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 20",
-            "en": "Feminale 페미날레 Archive 20"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-21.webp",
           "width": 1400,
-          "height": 1391,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 21",
-            "en": "Feminale 페미날레 Archive 21"
-          }
+          "height": 1391
         },
         {
           "src": "assets/feminale/feminale-22.webp",
           "width": 1400,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 22",
-            "en": "Feminale 페미날레 Archive 22"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-23.webp",
           "width": 1004,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 23",
-            "en": "Feminale 페미날레 Archive 23"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-24.webp",
           "width": 1170,
-          "height": 1138,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 24",
-            "en": "Feminale 페미날레 Archive 24"
-          }
+          "height": 1138
         },
         {
           "src": "assets/feminale/feminale-25.webp",
           "width": 1101,
-          "height": 1400,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 25",
-            "en": "Feminale 페미날레 Archive 25"
-          }
+          "height": 1400
         },
         {
           "src": "assets/feminale/feminale-26.webp",
           "width": 703,
-          "height": 1033,
-          "caption": {
-            "zh": "Feminale 페미날레 现场与项目档案 26",
-            "en": "Feminale 페미날레 Archive 26"
-          }
+          "height": 1033
         }
       ]
     }

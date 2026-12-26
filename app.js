@@ -60,7 +60,7 @@
     return `<details class="original"><summary>${html(tx('submitted') + languageNote)}</summary><div lang="${archiveLang}">${body.map(line=>`<p class="body-copy">${html(line)}</p>`).join('')}</div></details>`;
   }
   function profile(entry) {
-    return `<article class="subpage frame">${crumb([[tx('index'),'#/participants'],[name(entry)]])}<div class="profile-head"><div><p class="context">${html(tx('profile'))}${local(entry.location) ? ' · '+html(local(entry.location)) : ''}</p><h1 class="page-title${name(entry).split(/\s+/).some(word=>word.length>=12) ? ' long-name' : ''}">${html(name(entry))}</h1><p class="lead">${html(local(entry.summary))}</p><div class="profile-meta"><span class="meta-label">${html(tx('representative'))}</span><strong>${html(local(entry.attendee))}</strong></div></div><figure class="profile-logo"><img src="assets/${html(entry.thumb)}" width="640" height="420" alt="${html(name(entry))}"></figure></div>${original(entry)}<section class="records"><h2 class="subhead">${html(tx('more'))}</h2><div class="record-list">${entry.items.map(item=>row(itemUrl(entry,item),tx(item.type),local(item.title),item.date)).join('')}${row('#/meetings/we-know',tx('event'),tx('weKnow'),'2026')}</div>${entry.id === 'alkali' ? extLink('https://alkali.zhangzhaohao.com/',tx('projection')) : ''}</section>${entry.photos.length ? `<div class="photo-list">${entry.photos.map(photo).join('')}</div>` : ''}</article>`;
+    return `<article class="subpage frame">${crumb([[tx('index'),'#/participants'],[name(entry)]])}<div class="profile-head"><div><p class="context">${html(tx('profile'))}${local(entry.location) ? ' · '+html(local(entry.location)) : ''}</p><h1 class="page-title${name(entry).split(/\s+/).some(word=>word.length>=12) ? ' long-name' : ''}">${html(name(entry))}</h1><p class="lead">${html(local(entry.summary))}</p><div class="profile-meta"><span class="meta-label">${html(tx('representative'))}</span><strong>${html(local(entry.attendee))}</strong></div></div><figure class="profile-logo"><img src="assets/${html(entry.thumb)}" width="640" height="420" alt="${html(name(entry))}"></figure></div>${original(entry)}${entry.items.length || entry.id === 'alkali' ? `<section class="records"><h2 class="subhead">${html(tx('more'))}</h2><div class="record-list">${entry.items.map(item=>row(itemUrl(entry,item),tx(item.type),local(item.title),item.date)).join('')}</div>${entry.id === 'alkali' ? extLink('https://alkali.zhangzhaohao.com/',tx('projection')) : ''}</section>` : ''}${entry.photos.length ? `<div class="photo-list">${entry.photos.map(photo).join('')}</div>` : ''}</article>`;
   }
   function detail(entry, item) {
     const itemImage = item.illustration || entry.photos.find(p=>p.path===item.photo);
@@ -75,7 +75,7 @@
     if (window.lalmArchives?.[orgId] || orgStates[orgId] === 'loading') return;
     orgStates[orgId] = 'loading';
     const script = document.createElement('script');
-    script.src = 'content/org-' + orgId + '.js?v=20261227-orgs';
+    script.src = 'content/org-' + orgId + '.js?v=20261227-orgs2';
     const done = () => {
       orgStates[orgId] = window.lalmArchives?.[orgId] ? 'ready' : 'failed';
       script.remove();
@@ -160,7 +160,6 @@
         <dl class="gravity-people">${archive.people.map(person => `<div><dt>${html(local(person.name))}</dt><dd>${html(local(person.role))}</dd></div>`).join('')}</dl>
       </section>
       ${gravityTimeline(archive)}
-      <section class="records"><h2 class="subhead">${html(tx('meetings'))}</h2><div class="record-list">${row('#/meetings/we-know',tx('event'),tx('weKnow'),'2026')}</div></section>
     </article>`;
   }
   function gravityArticle(entry, article, archive) {

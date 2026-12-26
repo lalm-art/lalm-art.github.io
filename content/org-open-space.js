@@ -1,4 +1,4 @@
-// Auto-generated modular archive for open-space
+// Modular archive for open-space
 window.lalmArchives = window.lalmArchives || {};
 window.lalmArchives["open-space"] = {
   "id": "open-space",
@@ -43,39 +43,32 @@ window.lalmArchives["open-space"] = {
             "en": "Founder & Director"
           },
           "value": {
-            "zh": "陈进（Chen Jin，1963 年生于四川，联合发起人：朱冥、舒阳）",
-            "en": "Chen Jin (b. 1963, Sichuan; co-founded with Zhu Ming & Shu Yang)"
+            "zh": "陈进（Chen Jin，联合发起人：朱冥、舒阳）",
+            "en": "Chen Jin (co-founded with Zhu Ming & Shu Yang)"
           }
         },
         {
           "label": {
-            "zh": "当前空间",
+            "zh": "空间地址",
             "en": "Space"
           },
           "value": {
             "zh": "浙江下淤村 OPEN 空间",
             "en": "OPEN Space, Xiayu Village, Zhejiang"
           }
-        },
-        {
-          "label": {
-            "zh": "资料来源",
-            "en": "Sources"
-          },
-          "value": {
-            "zh": "经陈进授权整理自亚洲艺术文献库（AAA）、艺术档案网、SCMP 等中英文公开文献",
-            "en": "Compiled with Chen Jin’s permission from public Chinese & English archives (Asia Art Archive, Artda, SCMP, etc.)"
-          }
         }
       ],
-      "featuredPhotos": [
+      "cards": [
         {
-          "src": "assets/gallery/coke1.webp",
-          "width": 1200,
-          "height": 800,
-          "caption": {
-            "zh": "最高在第 22 届 OPEN 国际行为艺术节表演《喝可乐》Op. 3 No. 1（出自蔡青艺术节现场报告）。",
-            "en": "Highest performs Drinking Coca-Cola, Op. 3 No. 1, at the 22nd OPEN International Performance Art Festival (from Cai Qing’s festival report)."
+          "section": "timeline",
+          "cover": {
+            "src": "assets/gallery/coke1.webp",
+            "width": 1200,
+            "height": 800,
+            "caption": {
+              "zh": "最高在第 22 届 OPEN 国际行为艺术节表演《喝可乐》Op. 3 No. 1（出自蔡青艺术节现场报告）。",
+              "en": "Highest performs Drinking Coca-Cola, Op. 3 No. 1, at the 22nd OPEN International Performance Art Festival (from Cai Qing’s festival report)."
+            }
           }
         }
       ]
@@ -93,6 +86,17 @@ window.lalmArchives["open-space"] = {
         "zh": "从 2000 年北京怀柔起步，跨越成都、西安、长春、上海、798、宋庄，直至 2019 年第 20 届欧洲巡回与近年浙江下淤村在地实践。",
         "en": "From Huairou, Beijing in 2000 across Chengdu, Xi’an, Changchun, Shanghai, 798, and Songzhuang, to the 20th edition European tour in 2019 and rural live art practice in Xiayu Village."
       },
+      "gallery": [
+        {
+          "src": "assets/gallery/coke1.webp",
+          "width": 1200,
+          "height": 800,
+          "caption": {
+            "zh": "最高在第 22 届 OPEN 国际行为艺术节表演《喝可乐》Op. 3 No. 1（出自蔡青艺术节现场报告）。",
+            "en": "Highest performs Drinking Coca-Cola, Op. 3 No. 1, at the 22nd OPEN International Performance Art Festival (from Cai Qing’s festival report)."
+          }
+        }
+      ],
       "listTitle": {
         "zh": "OPEN 国际行为艺术节历届重要节点",
         "en": "Key Milestones of the OPEN International Performance Art Festival"

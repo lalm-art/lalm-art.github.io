@@ -1,4 +1,4 @@
-// Auto-generated modular archive for cementpark-tokyo
+// Modular archive for cementpark-tokyo
 window.lalmArchives = window.lalmArchives || {};
 window.lalmArchives["cementpark-tokyo"] = {
   "id": "cementpark-tokyo",
@@ -18,7 +18,7 @@ window.lalmArchives["cementpark-tokyo"] = {
       },
       "paragraphs": [
         {
-          "zh": "项目聚焦于行为、表演、戏剧、声音及其他身体表达形式，探索自由、即兴与实验性的艺术实践。艺术愿景延续水泥公园的创立理念（CementPark Tokyo follows the founding principles of CementPark）。",
+          "zh": "项目聚焦于行为、表演、戏剧、声音及其他身体表达形式，探索自由、即兴与实验性的艺术实践。艺术愿景延续水泥公园的创立理念。",
           "en": "Artistic vision: CementPark Tokyo follows the founding principles of CementPark."
         }
       ],
@@ -102,8 +102,8 @@ window.lalmArchives["cementpark-tokyo"] = {
         {
           "url": "https://drive.google.com/file/d/1zlBjhSviQV4kqjGU1l54M9f0nnaaLegv/view?usp=drivesdk",
           "label": {
-            "zh": "Logo 原件（Google Drive）",
-            "en": "Logo original (Google Drive)"
+            "zh": "Logo（Google Drive）",
+            "en": "Logo (Google Drive)"
           }
         }
       ]

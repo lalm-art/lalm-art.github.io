@@ -1,4 +1,4 @@
-// Reusable multi-section archive renderer matching LALM's editorial UI (ta-academy / gravitational-body).
+// Reusable multi-section archive renderer matching LALM's editorial UI.
 const orgArchive = (() => {
   function render(entry, archive, sectionId, {html, tx, local, crumb, orgUrl, extLink}) {
     const root = orgUrl(entry);
@@ -30,44 +30,39 @@ const orgArchive = (() => {
       const parasHtml = (active.paragraphs || []).map(p => `<p class="body-copy">${text(p)}</p>`).join('');
       body += `<section class="profile-head"><div><p class="context">${html(tx('profile'))}${local(entry.location) ? ' · ' + html(local(entry.location)) : ''}</p>${active.lead ? `<p class="lead">${text(active.lead)}</p>` : ''}${parasHtml}${linksHtml}</div><figure class="profile-logo"><img src="assets/${html(entry.thumb)}" alt="${html(orgName)}" width="640" height="420"></figure></section>`;
       if (metaHtml) body += `<section class="records">${metaHtml}</section>`;
-    } else if (active.lead) {
-      body += `<p class="lead ta-intro">${text(active.lead)}</p>`;
+    } else {
+      if (active.lead) body += `<p class="lead ta-intro">${text(active.lead)}</p>`;
+      if ((active.paragraphs || []).length) {
+        body += `<div class="org-notes">${active.paragraphs.map(p => `<p class="body-copy">${text(p)}</p>`).join('')}</div>`;
+      }
     }
 
     if (active.video && active.video.src) {
       body += `<figure class="archive-video"><video controls preload="metadata" playsinline src="${html(active.video.src)}"></video>${active.video.caption ? `<figcaption>${text(active.video.caption)}</figcaption>` : ''}</figure>`;
     }
 
-    if ((active.featuredPhotos || []).length) {
-      body += `<div class="ta-gallery">${active.featuredPhotos.map((p, i) => picture(p, i === 0)).join('')}</div>`;
-    }
-
     if ((active.cards || []).length) {
-      body += `<div class="ta-grid">${active.cards.map(c => {
+      body += `<div class="org-card-grid">${active.cards.map(c => {
         const target = sections.find(s => s.id === c.section);
         if (!target || !c.cover) return '';
         return `<a class="ta-card" href="${link(target.id)}"><div class="ta-card-image"><img src="${html(c.cover.src)}" width="${Number(c.cover.width) || 1200}" height="${Number(c.cover.height) || 800}" alt="" loading="lazy" decoding="async"></div><h3>${text(target.label)}</h3></a>`;
       }).join('')}</div>`;
     }
 
-    if ((active.groups || []).length) {
+    if (!isIntro && (active.groups || []).length) {
       body += `<div class="ta-series">${active.groups.map(g =>
-        `<section class="ta-entry"><h2>${text(g.title)}</h2><div class="ta-gallery">${(g.photos || []).map(p => picture(p)).join('')}</div></section>`
+        `<section class="ta-entry"><h2>${text(g.title)}</h2>${g.note ? `<p class="body-copy">${text(g.note)}</p>` : ''}<div class="ta-gallery">${(g.photos || []).map(p => picture(p)).join('')}</div></section>`
       ).join('')}</div>`;
     }
 
-    if ((active.gallery || []).length) {
-      body += `<section class="records"><div class="ta-gallery">${active.gallery.map((p, i) => picture(p, i < 2 && !isIntro)).join('')}</div></section>`;
+    if (!isIntro && (active.gallery || []).length) {
+      body += `<section class="records"><div class="ta-gallery">${active.gallery.map((p, i) => picture(p, i < 2)).join('')}</div></section>`;
     }
 
     if ((active.listItems || []).length) {
       body += `<section class="records">${active.listTitle ? `<h2 class="subhead">${text(active.listTitle)}</h2>` : ''}<ol class="ta-shows">${active.listItems.map(item =>
         `<li><span class="ta-date">${html(item.date || '')}</span><h3>${text(item.title)}</h3><span>${item.credit ? text(item.credit) : ''}</span></li>`
       ).join('')}</ol></section>`;
-    }
-
-    if (isIntro) {
-      body += `<section class="records"><h2 class="subhead">${html(tx('meetings'))}</h2><div class="record-list"><a class="record-row" href="#/meetings/we-know"><span class="small">${html(tx('event'))}</span><strong>${html(tx('weKnow'))}</strong><span class="small">2026</span></a></div></section>`;
     }
 
     const pageTitle = isIntro ? orgName : local(active.label);

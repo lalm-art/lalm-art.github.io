@@ -1,4 +1,4 @@
-// Auto-generated modular archive for cementpark
+// Modular archive for cementpark
 window.lalmArchives = window.lalmArchives || {};
 window.lalmArchives["cementpark"] = {
   "id": "cementpark",
@@ -19,7 +19,7 @@ window.lalmArchives["cementpark"] = {
       "paragraphs": [
         {
           "zh": "主要板块涵盖：每周的水泥公园 LIVE HOUSE（已举办逾 300 期）、水泥公园线上会议（2020–2021）、100 期与 300 期全球 21 城联动共时现场、要空间展览「我们就是行为」、BANK 画廊即兴现场、上海静默封控期线上项目「That’s World」，以及 2018–2026 九届水泥公园现场艺术节与国际艺术家工作坊。",
-          "en": "Core programmes include the weekly CementPark LIVE HOUSE (300+ editions), Online Meetings (2020–2021), the 100th and 300th 21-city global simultaneous live art relays, exhibitions at Yao Space and BANK Gallery, the 2022 “That’s World” lockdown archive, and nine editions of the CementPark Live Art Festival (2018–2026) alongside international workshops."
+          "en": "Core programmes include the weekly CementPark LIVE HOUSE (300+ editions), Online Meetings (2020–2021), the 100th and 300th 21-city global simultaneous live art relays, exhibitions at Yao Space and BANK Gallery, the 2022 “That’s World” online project, and nine editions of the CementPark Live Art Festival (2018–2026) alongside international workshops."
         }
       ],
       "meta": [
@@ -35,8 +35,8 @@ window.lalmArchives["cementpark"] = {
         },
         {
           "label": {
-            "zh": "发起人 / 参会者",
-            "en": "Representative"
+            "zh": "发起人 / 负责人",
+            "en": "Founder / Organizer"
           },
           "value": {
             "zh": "吕德生（Lyu Desheng）",
@@ -63,37 +63,13 @@ window.lalmArchives["cementpark"] = {
           }
         }
       ],
-      "featuredPhotos": [
-        {
-          "src": "assets/cementpark/festival-poster-18.webp",
-          "width": 672,
-          "height": 1400,
-          "caption": {
-            "zh": "2026第九届水泥公园艺术节海报",
-            "en": "2026第九届水泥公园艺术节海报"
-          }
-        },
-        {
-          "src": "assets/cementpark/festival-poster-01.webp",
-          "width": 933,
-          "height": 1400,
-          "caption": {
-            "zh": "2018第一届水泥公园现场艺术节海报",
-            "en": "2018第一届水泥公园现场艺术节海报"
-          }
-        }
-      ],
       "cards": [
         {
           "section": "livehouse",
           "cover": {
             "src": "assets/cementpark/livehouse-01.webp",
             "width": 1200,
-            "height": 509,
-            "caption": {
-              "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-              "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-            }
+            "height": 509
           }
         },
         {
@@ -113,11 +89,7 @@ window.lalmArchives["cementpark"] = {
           "cover": {
             "src": "assets/cementpark/ep300-01.webp",
             "width": 267,
-            "height": 378,
-            "caption": {
-              "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-              "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-            }
+            "height": 378
           }
         },
         {
@@ -147,222 +119,132 @@ window.lalmArchives["cementpark"] = {
         "zh": "水泥公园 LIVE HOUSE 并非传统音乐演出场所，而是一个持续运转的「现场艺术发生场」，一般每周举办一期，汇聚行为、剧场、声音与集体即兴实践。",
         "en": "Rather than a conventional music venue, CementPark LIVE HOUSE operates as a weekly laboratory for performance art, theatre, sound, and collective improvisation."
       },
+      "paragraphs": [
+        {
+          "zh": "部分参与艺术家与团体（据水泥公园文献）：林宏佳、黄宽、Kenneth Dow+Lisa Schwabe、开塞露乐队、邱驰、阿科、Bill Aitchison、阿里吃、Jared Mimm、林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish、阿钟、潘晨农、王一土、郑一方、月台小组、Julie S、Eric、苏佰威、Celin Jiang&Sori Kim、Jamey Braden、尹希、严安、树、刘璇、王一土、vita张维、阿湘、郑曦、严振涛、潘晨农、吕德生 武汉即兴、李君骁、徐瑾瑾、加正、（   ）、沭阳、Shu、A L、子b、（   ）、彭湘、BT稀饭、郑确、美莎、叶勇、路雯琪、徐宛、高程、Jamey Braden、邓上东、和丽斌、黎之阳、二阶堂·伊奥、谢松庆、徐珺、小凹、Rin、又岚、大壮、司屠、元和、B.A.T、胡应超、玎玎、曲媛媛。",
+          "en": "Selected participating artists & collectives: 林宏佳、黄宽、Kenneth Dow+Lisa Schwabe、开塞露乐队、邱驰、阿科、Bill Aitchison、阿里吃、Jared Mimm、林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish、阿钟、潘晨农、王一土、郑一方、月台小组、Julie S、Eric、苏佰威、Celin Jiang&Sori Kim、Jamey Braden、尹希、严安、树、刘璇、王一土、vita张维、阿湘、郑曦、严振涛、潘晨农、吕德生 武汉即兴、李君骁、徐瑾瑾、加正、（   ）、沭阳、Shu、A L、子b、（   ）、彭湘、BT稀饭、郑确、美莎、叶勇、路雯琪、徐宛、高程、Jamey Braden、邓上东、和丽斌、黎之阳、二阶堂·伊奥、谢松庆、徐珺、小凹、Rin、又岚、大壮、司屠、元和、B.A.T、胡应超、玎玎、曲媛媛."
+        }
+      ],
       "gallery": [
         {
           "src": "assets/cementpark/livehouse-01.webp",
           "width": 1200,
-          "height": 509,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 509
         },
         {
           "src": "assets/cementpark/livehouse-02.webp",
           "width": 1080,
-          "height": 810,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 810
         },
         {
           "src": "assets/cementpark/livehouse-03.webp",
           "width": 1080,
-          "height": 608,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 608
         },
         {
           "src": "assets/cementpark/livehouse-04.webp",
           "width": 1080,
-          "height": 810,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 810
         },
         {
           "src": "assets/cementpark/livehouse-05.webp",
           "width": 1080,
-          "height": 810,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 810
         },
         {
           "src": "assets/cementpark/livehouse-06.webp",
           "width": 1080,
-          "height": 810,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 810
         },
         {
           "src": "assets/cementpark/livehouse-07.webp",
           "width": 365,
-          "height": 546,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 546
         },
         {
           "src": "assets/cementpark/livehouse-08.webp",
           "width": 800,
-          "height": 533,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 533
         },
         {
           "src": "assets/cementpark/livehouse-09.webp",
           "width": 800,
-          "height": 600,
-          "caption": {
-            "zh": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽",
-            "en": "第一期集体即兴 / 第一期现场活动结束后的合影，搜我空间 / 第4期集体即兴 / 高旭作品 / 林宏佳 / 黄宽"
-          }
+          "height": 600
         },
         {
           "src": "assets/cementpark/livehouse-10.webp",
           "width": 477,
-          "height": 358,
-          "caption": {
-            "zh": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish",
-            "en": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish"
-          }
+          "height": 358
         },
         {
           "src": "assets/cementpark/livehouse-11.webp",
           "width": 658,
-          "height": 357,
-          "caption": {
-            "zh": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish",
-            "en": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish"
-          }
+          "height": 357
         },
         {
           "src": "assets/cementpark/livehouse-12.webp",
           "width": 532,
-          "height": 355,
-          "caption": {
-            "zh": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish",
-            "en": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish"
-          }
+          "height": 355
         },
         {
           "src": "assets/cementpark/livehouse-13.webp",
           "width": 476,
-          "height": 357,
-          "caption": {
-            "zh": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish",
-            "en": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish"
-          }
+          "height": 357
         },
         {
           "src": "assets/cementpark/livehouse-14.webp",
           "width": 521,
-          "height": 347,
-          "caption": {
-            "zh": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish",
-            "en": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish"
-          }
+          "height": 347
         },
         {
           "src": "assets/cementpark/livehouse-15.webp",
           "width": 1200,
-          "height": 900,
-          "caption": {
-            "zh": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish",
-            "en": "开塞露乐队 / 邱驰 / 阿科、Bill Aitchison、阿里吃 / Jared Mimm / 林宏佳、丹尼、董亚江、疯马、王宇宙、伍鹭、liujiewen、Echo、Fish"
-          }
+          "height": 900
         },
         {
           "src": "assets/cementpark/livehouse-16.webp",
           "width": 900,
-          "height": 1200,
-          "caption": {
-            "zh": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品",
-            "en": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品"
-          }
+          "height": 1200
         },
         {
           "src": "assets/cementpark/livehouse-17.webp",
           "width": 675,
-          "height": 1200,
-          "caption": {
-            "zh": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品",
-            "en": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品"
-          }
+          "height": 1200
         },
         {
           "src": "assets/cementpark/livehouse-18.webp",
           "width": 765,
-          "height": 574,
-          "caption": {
-            "zh": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品",
-            "en": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品"
-          }
+          "height": 574
         },
         {
           "src": "assets/cementpark/livehouse-19.webp",
           "width": 1026,
-          "height": 684,
-          "caption": {
-            "zh": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品",
-            "en": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品"
-          }
+          "height": 684
         },
         {
           "src": "assets/cementpark/livehouse-20.webp",
           "width": 1080,
-          "height": 608,
-          "caption": {
-            "zh": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品",
-            "en": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品"
-          }
+          "height": 608
         },
         {
           "src": "assets/cementpark/livehouse-21.webp",
           "width": 514,
-          "height": 685,
-          "caption": {
-            "zh": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品",
-            "en": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品"
-          }
+          "height": 685
         },
         {
           "src": "assets/cementpark/livehouse-22.webp",
           "width": 1200,
-          "height": 675,
-          "caption": {
-            "zh": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品",
-            "en": "阿钟 / 潘晨农 / 王一土、郑一方 / 月台小组 / Julie S / 作品"
-          }
+          "height": 675
         },
         {
           "src": "assets/cementpark/livehouse-23.webp",
           "width": 465,
-          "height": 465,
-          "caption": {
-            "zh": "Celin Jiang&Sori Kim / Jamey Braden / 尹希 / 严安 / 树 / 刘璇",
-            "en": "Celin Jiang&Sori Kim / Jamey Braden / 尹希 / 严安 / 树 / 刘璇"
-          }
+          "height": 465
         },
         {
           "src": "assets/cementpark/livehouse-24.webp",
           "width": 900,
-          "height": 1200,
-          "caption": {
-            "zh": "Celin Jiang&Sori Kim / Jamey Braden / 尹希 / 严安 / 树 / 刘璇",
-            "en": "Celin Jiang&Sori Kim / Jamey Braden / 尹希 / 严安 / 树 / 刘璇"
-          }
+          "height": 1200
         }
       ]
     },
@@ -376,8 +258,8 @@ window.lalmArchives["cementpark"] = {
         "fr": "Festivals annuels"
       },
       "lead": {
-        "zh": "水泥公园现场艺术节自 2018 年发起，截至 2026 年已举办九届。以下收录 2018–2026 历届艺术节与三周年完整海报（18 张）。",
-        "en": "Launched in 2018, the CementPark Live Art Festival has reached nine editions by 2026. Complete archive of 18 festival and anniversary posters."
+        "zh": "水泥公园现场艺术节自 2018 年发起，截至 2026 年已举办九届。以下为历届艺术节与三周年海报。",
+        "en": "Launched in 2018, the CementPark Live Art Festival has reached nine editions by 2026. Archive of festival and anniversary posters."
       },
       "gallery": [
         {
@@ -554,7 +436,7 @@ window.lalmArchives["cementpark"] = {
         "fr": "Projets & réunions en ligne"
       },
       "lead": {
-        "zh": "涵盖 2020 年 100 期全球 21 城联动、2021 年要空间与 BANK 画廊现场、2022 年「That’s World」封控征集、2024 年 300 期全球共时现场，以及 2020–2021 年水泥公园线上会议完整记录。",
+        "zh": "涵盖 2020 年 100 期全球 21 城联动、2021 年要空间与 BANK 画廊现场、2022 年「That’s World」封控征集、2024 年 300 期全球共时现场，以及 2020–2021 年水泥公园线上会议记录。",
         "en": "Includes the 100th (2020) and 300th (2024) 21-city global simultaneous relays, Yao Space & BANK Gallery events (2021), “That’s World” (2022), and the 2020–2021 Online Meetings archive."
       },
       "groups": [
@@ -567,11 +449,7 @@ window.lalmArchives["cementpark"] = {
             {
               "src": "assets/cementpark/ep100-01.webp",
               "width": 402,
-              "height": 604,
-              "caption": {
-                "zh": "2020年我们联合了在北京、楚雄、东京、杭州、合肥、江山、景德镇、里斯本、伦敦、米兰、南京、南宁、上海、苏州、太原、唐山、武汉、西安、重庆、芝加哥等全球21个城市的艺术家在本地分别",
-                "en": "2020年我们联合了在北京、楚雄、东京、杭州、合肥、江山、景德镇、里斯本、伦敦、米兰、南京、南宁、上海、苏州、太原、唐山、武汉、西安、重庆、芝加哥等全球21个城市的艺术家在本地分别"
-              }
+              "height": 604
             }
           ]
         },
@@ -584,110 +462,62 @@ window.lalmArchives["cementpark"] = {
             {
               "src": "assets/cementpark/projects-01.webp",
               "width": 480,
-              "height": 270,
-              "caption": {
-                "zh": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C",
-                "en": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C"
-              }
+              "height": 270
             },
             {
               "src": "assets/cementpark/projects-02.webp",
               "width": 309,
-              "height": 550,
-              "caption": {
-                "zh": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C",
-                "en": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C"
-              }
+              "height": 550
             },
             {
               "src": "assets/cementpark/projects-03.webp",
               "width": 617,
-              "height": 347,
-              "caption": {
-                "zh": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C",
-                "en": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C"
-              }
+              "height": 347
             },
             {
               "src": "assets/cementpark/projects-04.webp",
               "width": 1200,
-              "height": 675,
-              "caption": {
-                "zh": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C",
-                "en": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C"
-              }
+              "height": 675
             },
             {
               "src": "assets/cementpark/projects-05.webp",
               "width": 456,
-              "height": 759,
-              "caption": {
-                "zh": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C",
-                "en": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C"
-              }
+              "height": 759
             },
             {
               "src": "assets/cementpark/projects-06.webp",
               "width": 481,
-              "height": 359,
-              "caption": {
-                "zh": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C",
-                "en": "四、在要空间的展览和现场 | 我们就是行为 / IV、\"We Are Performance\": A Month-Long Experiment at YELL SPACE / C"
-              }
+              "height": 359
             },
             {
               "src": "assets/cementpark/projects-07.webp",
               "width": 403,
-              "height": 605,
-              "caption": {
-                "zh": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场",
-                "en": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场"
-              }
+              "height": 605
             },
             {
               "src": "assets/cementpark/projects-08.webp",
               "width": 570,
-              "height": 380,
-              "caption": {
-                "zh": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场",
-                "en": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场"
-              }
+              "height": 380
             },
             {
               "src": "assets/cementpark/projects-09.webp",
               "width": 653,
-              "height": 367,
-              "caption": {
-                "zh": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场",
-                "en": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场"
-              }
+              "height": 367
             },
             {
               "src": "assets/cementpark/projects-10.webp",
               "width": 554,
-              "height": 369,
-              "caption": {
-                "zh": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场",
-                "en": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场"
-              }
+              "height": 369
             },
             {
               "src": "assets/cementpark/projects-11.webp",
               "width": 552,
-              "height": 368,
-              "caption": {
-                "zh": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场",
-                "en": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场"
-              }
+              "height": 368
             },
             {
               "src": "assets/cementpark/projects-12.webp",
               "width": 634,
-              "height": 951,
-              "caption": {
-                "zh": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场",
-                "en": "五、在BANK画廊的即兴现场 / 2021年，我们跟上海的BANK画廊联合筹办了“你看见的就是你看见的”行为艺术即兴现场，邀请了来自上海、武汉、西安、成都的约20位艺术家进行了一场"
-              }
+              "height": 951
             }
           ]
         },
@@ -700,90 +530,54 @@ window.lalmArchives["cementpark"] = {
             {
               "src": "assets/cementpark/ep300-01.webp",
               "width": 267,
-              "height": 378,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 378
             },
             {
               "src": "assets/cementpark/ep300-02.webp",
               "width": 310,
-              "height": 439,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 439
             },
             {
               "src": "assets/cementpark/ep300-03.webp",
               "width": 275,
-              "height": 367,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 367
             },
             {
               "src": "assets/cementpark/ep300-04.webp",
               "width": 275,
-              "height": 366,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 366
             },
             {
               "src": "assets/cementpark/ep300-05.webp",
               "width": 318,
-              "height": 382,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 382
             },
             {
               "src": "assets/cementpark/ep300-06.webp",
               "width": 594,
-              "height": 1056,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 1056
             },
             {
               "src": "assets/cementpark/ep300-07.webp",
               "width": 279,
-              "height": 394,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 394
             },
             {
               "src": "assets/cementpark/ep300-08.webp",
               "width": 320,
-              "height": 320,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 320
             },
             {
               "src": "assets/cementpark/ep300-09.webp",
               "width": 283,
-              "height": 424,
-              "caption": {
-                "zh": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启：",
-                "en": "九.水泥公园 300 期：全球共时现场水泥公园300期 / 2024 年 9 月 8 日，水泥公园迎来第 300 期现场实践。此次活动打破地域边界，联合全球 21 个城市同步开启："
-              }
+              "height": 424
             }
           ]
         }
       ],
       "listTitle": {
-        "zh": "水泥公园线上会议归档（2020–2021，共 39 期）",
-        "en": "CementPark Online Meetings Archive (2020–2021, 39 sessions)"
+        "zh": "水泥公园线上会议（2020–2021）",
+        "en": "CementPark Online Meetings (2020–2021)"
       },
       "listItems": [
         {
@@ -1071,14 +865,14 @@ window.lalmArchives["cementpark"] = {
         "fr": "Ateliers & œuvres"
       },
       "lead": {
-        "zh": "收录 Chumpon Apisuk、Rokko Juhasz、Tomasz Szrama、司屠、和丽斌等国际与本土艺术家工作坊海报（5 张），以及往届水泥公园艺术节精选现场作品。",
-        "en": "Posters from workshops led by Chumpon Apisuk, Rokko Juhasz, Tomasz Szrama, Situ, and He Libin (5 posters), alongside selected works from past CementPark festivals."
+        "zh": "收录 Chumpon Apisuk、Rokko Juhasz、Tomasz Szrama、司屠、和丽斌等艺术家工作坊海报，以及往届水泥公园现场艺术节部分现场记录。",
+        "en": "Workshop posters led by Chumpon Apisuk, Rokko Juhasz, Tomasz Szrama, Situ, and He Libin, alongside selected live art documentation from past CementPark festivals."
       },
       "groups": [
         {
           "title": {
-            "zh": "艺术家工作坊海报（5 张）",
-            "en": "Artist Workshop Posters (5)"
+            "zh": "艺术家工作坊海报",
+            "en": "Artist Workshop Posters"
           },
           "photos": [
             {
@@ -1130,261 +924,153 @@ window.lalmArchives["cementpark"] = {
         },
         {
           "title": {
-            "zh": "往届艺术节精选现场作品（28 张）",
-            "en": "Selected Works from Past Festivals (28)"
+            "zh": "往届艺术节部分作品现场",
+            "en": "Selected Works from Past Festivals"
+          },
+          "note": {
+            "zh": "部分参与艺术家（据水泥公园文献）：雷轶舟、颜峻、高程、艺术节做水泥块印章和包饺子、最高、嗨烦、褚易、高书艺 万松坤、发发、陈世友、黄宽、4125&邹奕晨、林宏佳&嗨烦、张艺琳、Jared Mimm、加正、伊凡、王楚雯、Orange、Vu Duc Toan、丹尼&思琪、司屠、陈昱汝、陈、曲媛媛、黄子玥、陈冰、卜康文、Nguyen Thi Diep、Chumpon Apisuk、林中飞、啸啸、成壁卿、阿莫、严安、（   ）、姚蘅、依然、程一人、杨钰、集体即兴、马羊、依然、彭湘、Dang Thuy Anh、郑确、吕德生、程一人、树、诚诚、最高 Mia、王一土 郑一方、严安、潘晨农、阿莫、Vu Duc Toan、诚诚、Mart、程一人、刘璇、程志远、天空空、B.A.T、秦超伦、Chantawipa Apisuk,Chumpon Apisuk、霓、吴欣怡、Ishraki、又岚、BT稀饭、郑一方、Tomas、黄奎、赵子毅、何虞晨、赵轩、陈进、张维、高旭、熊涔宇、谢松庆、CMVP、黄镜璇、陈怡、黑月·季胜利、Trees。",
+            "en": "Selected participating artists: 雷轶舟、颜峻、高程、艺术节做水泥块印章和包饺子、最高、嗨烦、褚易、高书艺 万松坤、发发、陈世友、黄宽、4125&邹奕晨、林宏佳&嗨烦、张艺琳、Jared Mimm、加正、伊凡、王楚雯、Orange、Vu Duc Toan、丹尼&思琪、司屠、陈昱汝、陈、曲媛媛、黄子玥、陈冰、卜康文、Nguyen Thi Diep、Chumpon Apisuk、林中飞、啸啸、成壁卿、阿莫、严安、（   ）、姚蘅、依然、程一人、杨钰、集体即兴、马羊、依然、彭湘、Dang Thuy Anh、郑确、吕德生、程一人、树、诚诚、最高 Mia、王一土 郑一方、严安、潘晨农、阿莫、Vu Duc Toan、诚诚、Mart、程一人、刘璇、程志远、天空空、B.A.T、秦超伦、Chantawipa Apisuk,Chumpon Apisuk、霓、吴欣怡、Ishraki、又岚、BT稀饭、郑一方、Tomas、黄奎、赵子毅、何虞晨、赵轩、陈进、张维、高旭、熊涔宇、谢松庆、CMVP、黄镜璇、陈怡、黑月·季胜利、Trees."
           },
           "photos": [
             {
               "src": "assets/cementpark/works-01.webp",
               "width": 420,
-              "height": 521,
-              "caption": {
-                "zh": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦",
-                "en": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦"
-              }
+              "height": 521
             },
             {
               "src": "assets/cementpark/works-02.webp",
               "width": 900,
-              "height": 1200,
-              "caption": {
-                "zh": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦",
-                "en": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦"
-              }
+              "height": 1200
             },
             {
               "src": "assets/cementpark/works-03.webp",
               "width": 1200,
-              "height": 900,
-              "caption": {
-                "zh": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦",
-                "en": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦"
-              }
+              "height": 900
             },
             {
               "src": "assets/cementpark/works-04.webp",
               "width": 1200,
-              "height": 900,
-              "caption": {
-                "zh": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦",
-                "en": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦"
-              }
+              "height": 900
             },
             {
               "src": "assets/cementpark/works-05.webp",
               "width": 787,
-              "height": 511,
-              "caption": {
-                "zh": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦",
-                "en": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦"
-              }
+              "height": 511
             },
             {
               "src": "assets/cementpark/works-06.webp",
               "width": 731,
-              "height": 549,
-              "caption": {
-                "zh": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦",
-                "en": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦"
-              }
+              "height": 549
             },
             {
               "src": "assets/cementpark/works-07.webp",
               "width": 1200,
-              "height": 800,
-              "caption": {
-                "zh": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦",
-                "en": "雷轶舟 / 颜峻 / 高程 / 艺术节做水泥块印章和包饺子 / 最高 / 嗨烦"
-              }
+              "height": 800
             },
             {
               "src": "assets/cementpark/works-08.webp",
               "width": 501,
-              "height": 668,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 668
             },
             {
               "src": "assets/cementpark/works-09.webp",
               "width": 634,
-              "height": 1200,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 1200
             },
             {
               "src": "assets/cementpark/works-10.webp",
               "width": 579,
-              "height": 435,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 435
             },
             {
               "src": "assets/cementpark/works-11.webp",
               "width": 782,
-              "height": 440,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 440
             },
             {
               "src": "assets/cementpark/works-12.webp",
               "width": 582,
-              "height": 437,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 437
             },
             {
               "src": "assets/cementpark/works-13.webp",
               "width": 351,
-              "height": 527,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 527
             },
             {
               "src": "assets/cementpark/works-14.webp",
               "width": 787,
-              "height": 524,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 524
             },
             {
               "src": "assets/cementpark/works-15.webp",
               "width": 700,
-              "height": 525,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 525
             },
             {
               "src": "assets/cementpark/works-16.webp",
               "width": 787,
-              "height": 524,
-              "caption": {
-                "zh": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / ",
-                "en": "高书艺 万松坤 / 《原始汤》,导演：Bill Aitchison艺术家：柴紫絮、高书艺、张学子、孙奎星、刘璇、最高、Patrick Phelps / 发发 / 陈世友、黄宽 / "
-              }
+              "height": 524
             },
             {
               "src": "assets/cementpark/works-17.webp",
               "width": 490,
-              "height": 326,
-              "caption": {
-                "zh": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高",
-                "en": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高"
-              }
+              "height": 326
             },
             {
               "src": "assets/cementpark/works-18.webp",
               "width": 462,
-              "height": 346,
-              "caption": {
-                "zh": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高",
-                "en": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高"
-              }
+              "height": 346
             },
             {
               "src": "assets/cementpark/works-19.webp",
               "width": 430,
-              "height": 323,
-              "caption": {
-                "zh": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高",
-                "en": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高"
-              }
+              "height": 323
             },
             {
               "src": "assets/cementpark/works-20.webp",
               "width": 459,
-              "height": 344,
-              "caption": {
-                "zh": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高",
-                "en": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高"
-              }
+              "height": 344
             },
             {
               "src": "assets/cementpark/works-21.webp",
               "width": 488,
-              "height": 325,
-              "caption": {
-                "zh": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高",
-                "en": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高"
-              }
+              "height": 325
             },
             {
               "src": "assets/cementpark/works-22.webp",
               "width": 522,
-              "height": 346,
-              "caption": {
-                "zh": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高",
-                "en": "Jared Mimm / 加正 / 伊凡 / 王楚雯 / Orange / 最高"
-              }
+              "height": 346
             },
             {
               "src": "assets/cementpark/works-23.webp",
               "width": 1200,
-              "height": 800,
-              "caption": {
-                "zh": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛",
-                "en": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛"
-              }
+              "height": 800
             },
             {
               "src": "assets/cementpark/works-24.webp",
               "width": 1200,
-              "height": 800,
-              "caption": {
-                "zh": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛",
-                "en": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛"
-              }
+              "height": 800
             },
             {
               "src": "assets/cementpark/works-25.webp",
               "width": 582,
-              "height": 328,
-              "caption": {
-                "zh": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛",
-                "en": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛"
-              }
+              "height": 328
             },
             {
               "src": "assets/cementpark/works-26.webp",
               "width": 432,
-              "height": 324,
-              "caption": {
-                "zh": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛",
-                "en": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛"
-              }
+              "height": 324
             },
             {
               "src": "assets/cementpark/works-27.webp",
               "width": 795,
-              "height": 597,
-              "caption": {
-                "zh": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛",
-                "en": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛"
-              }
+              "height": 597
             },
             {
               "src": "assets/cementpark/works-28.webp",
               "width": 1200,
-              "height": 675,
-              "caption": {
-                "zh": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛",
-                "en": "Vu Duc Toan / 丹尼&思琪 / 司屠 / 陈昱汝 / 陈 / 曲媛媛"
-              }
+              "height": 675
             }
           ]
         }
