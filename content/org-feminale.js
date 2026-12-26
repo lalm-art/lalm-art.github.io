@@ -65,7 +65,7 @@ window.lalmArchives["feminale"] = {
         {
           "section": "gallery",
           "cover": {
-            "src": "assets/feminale/feminale-03.webp",
+            "src": "assets/feminale/feminale-01.webp",
             "width": 1374,
             "height": 1124
           }
@@ -88,77 +88,77 @@ window.lalmArchives["feminale"] = {
       "gallery": [
         {
           "src": "assets/feminale/feminale-01.webp",
-          "width": 646,
-          "height": 1400
-        },
-        {
-          "src": "assets/feminale/feminale-02.webp",
-          "width": 646,
-          "height": 1400
-        },
-        {
-          "src": "assets/feminale/feminale-03.webp",
           "width": 1374,
           "height": 1124
         },
         {
-          "src": "assets/feminale/feminale-04.webp",
+          "src": "assets/feminale/feminale-02.webp",
           "width": 1050,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-05.webp",
+          "src": "assets/feminale/feminale-03.webp",
           "width": 1246,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-06.webp",
+          "src": "assets/feminale/feminale-04.webp",
           "width": 863,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-07.webp",
+          "src": "assets/feminale/feminale-05.webp",
           "width": 828,
           "height": 743
         },
         {
-          "src": "assets/feminale/feminale-08.webp",
+          "src": "assets/feminale/feminale-06.webp",
           "width": 1119,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-09.webp",
+          "src": "assets/feminale/feminale-07.webp",
           "width": 1400,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-10.webp",
+          "src": "assets/feminale/feminale-08.webp",
           "width": 1400,
           "height": 992
         },
         {
-          "src": "assets/feminale/feminale-11.webp",
+          "src": "assets/feminale/feminale-09.webp",
           "width": 1007,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-12.webp",
+          "src": "assets/feminale/feminale-10.webp",
           "width": 828,
           "height": 1054
         },
         {
-          "src": "assets/feminale/feminale-13.webp",
+          "src": "assets/feminale/feminale-11.webp",
           "width": 821,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-14.webp",
+          "src": "assets/feminale/feminale-12.webp",
           "width": 1400,
           "height": 1345
         },
         {
-          "src": "assets/feminale/feminale-15.webp",
+          "src": "assets/feminale/feminale-13.webp",
           "width": 1400,
+          "height": 1400
+        },
+        {
+          "src": "assets/feminale/feminale-14.webp",
+          "width": 993,
+          "height": 1400
+        },
+        {
+          "src": "assets/feminale/feminale-15.webp",
+          "width": 991,
           "height": 1400
         },
         {
@@ -168,51 +168,36 @@ window.lalmArchives["feminale"] = {
         },
         {
           "src": "assets/feminale/feminale-17.webp",
-          "width": 991,
-          "height": 1400
-        },
-        {
-          "src": "assets/feminale/feminale-18.webp",
-          "width": 993,
-          "height": 1400
-        },
-        {
-          "src": "assets/feminale/feminale-19.webp",
           "width": 994,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-20.webp",
+          "src": "assets/feminale/feminale-18.webp",
           "width": 1050,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-21.webp",
+          "src": "assets/feminale/feminale-19.webp",
           "width": 1400,
           "height": 1391
         },
         {
-          "src": "assets/feminale/feminale-22.webp",
+          "src": "assets/feminale/feminale-20.webp",
           "width": 1400,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-23.webp",
+          "src": "assets/feminale/feminale-21.webp",
           "width": 1004,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-24.webp",
-          "width": 1170,
-          "height": 1138
-        },
-        {
-          "src": "assets/feminale/feminale-25.webp",
+          "src": "assets/feminale/feminale-22.webp",
           "width": 1101,
           "height": 1400
         },
         {
-          "src": "assets/feminale/feminale-26.webp",
+          "src": "assets/feminale/feminale-23.webp",
           "width": 703,
           "height": 1033
         }

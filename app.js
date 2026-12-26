@@ -75,7 +75,7 @@
     if (window.lalmArchives?.[orgId] || orgStates[orgId] === 'loading') return;
     orgStates[orgId] = 'loading';
     const script = document.createElement('script');
-    script.src = 'content/org-' + orgId + '.js?v=20261227-orgs2';
+    script.src = 'content/org-' + orgId + '.js?v=20261227-orgs3';
     const done = () => {
       orgStates[orgId] = window.lalmArchives?.[orgId] ? 'ready' : 'failed';
       script.remove();

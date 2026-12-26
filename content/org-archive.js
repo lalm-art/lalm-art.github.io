@@ -1,16 +1,26 @@
-// Reusable multi-section archive renderer matching LALM's editorial UI.
+// Reusable 1/2/3-level archive renderer matching LALM's editorial UI.
 const orgArchive = (() => {
   function render(entry, archive, sectionId, {html, tx, local, crumb, orgUrl, extLink}) {
     const root = orgUrl(entry);
     const orgName = local(entry.name);
     const sections = archive.sections || [];
-    const active = sections.find(s => s.id === sectionId) || sections[0];
-    const isIntro = active.id === sections[0].id;
-    const link = id => id === sections[0].id ? root : `${root}/${id}`;
+    const topSections = sections.filter(s => !s.parent);
+    const active = sections.find(s => s.id === sectionId) || topSections[0] || sections[0];
+    const isIntro = active.id === topSections[0].id;
+    const parentSection = active.parent ? sections.find(s => s.id === active.parent) : null;
+    const siblings = parentSection ? sections.filter(s => s.parent === parentSection.id) : [];
+    const link = id => id === topSections[0].id ? root : `${root}/${id}`;
     const text = val => html(local(val));
 
-    const nav = () => sections.length > 1
-      ? `<nav class="ta-section-nav" aria-label="${html(tx('nav'))}">${sections.map(s =>
+    const nav = () => topSections.length > 1
+      ? `<nav class="ta-section-nav" aria-label="${html(tx('nav'))}">${topSections.map(s => {
+          const isCurrent = s.id === active.id || (parentSection && s.id === parentSection.id);
+          return `<a href="${link(s.id)}"${isCurrent ? ' aria-current="page"' : ''}>${text(s.label)}</a>`;
+        }).join('')}</nav>`
+      : '';
+
+    const subNav = () => siblings.length > 1
+      ? `<nav class="ta-section-nav org-sub-nav" aria-label="${html(tx('nav'))}">${siblings.map(s =>
           `<a href="${link(s.id)}"${s.id === active.id ? ' aria-current="page"' : ''}>${text(s.label)}</a>`).join('')}</nav>`
       : '';
 
@@ -68,11 +78,12 @@ const orgArchive = (() => {
     const pageTitle = isIntro ? orgName : local(active.label);
     const trail = [[tx('index'), '#/participants']];
     if (!isIntro) trail.push([orgName, root]);
+    if (parentSection) trail.push([local(parentSection.label), link(parentSection.id)]);
     trail.push([pageTitle]);
 
     return {
       title: pageTitle,
-      markup: `<article class="subpage frame ta-chapter${isIntro ? ' ta-profile' : ''}">${crumb(trail)}<h1 class="page-title">${html(pageTitle)}</h1>${nav()}${body}${nav()}</article>`
+      markup: `<article class="subpage frame ta-chapter${isIntro ? ' ta-profile' : ''}">${crumb(trail)}<h1 class="page-title">${html(pageTitle)}</h1>${nav()}${subNav()}${body}${nav()}</article>`
     };
   }
   return {render};
